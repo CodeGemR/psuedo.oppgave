@@ -1,0 +1,49 @@
+h1::before{
+    content: "ㅤㅤ";
+    width: 50px;
+    text-decoration: line-through;
+}  
+
+li::after{
+    content: "★";
+    color: gold;
+}
+
+::before{
+    color: brown;
+}
+
+::after{
+    background-color: blueviolet;
+}
+
+li:nth-child(odd):not(:nth-child(3),:nth-child(1),:nth-child(11)){
+    background-color: blue;
+}
+
+li:first-child{
+    background-color: black;
+    size: 100px;
+}
+li:last-child{
+    background-color: black;
+    size: 100px;
+}
+
+
+button{
+    width: 100px;
+    height: 20px;
+}
+
+@keyframes slideright{
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(50%);
+    }
+}
+button:hover{
+    animation: slideright 1s ease-in-out forwards;
+}
